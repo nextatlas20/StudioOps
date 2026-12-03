@@ -1,0 +1,4 @@
+[project]
+name = "auth-guard"
+version = "1.2.0"
+dependencies = ["pyjwt>=2.8"]
