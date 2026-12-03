@@ -1,0 +1,4 @@
+[project]
+name = "metrics-sink"
+version = "2.0.0"
+dependencies = ["protobuf>=4.25"]
